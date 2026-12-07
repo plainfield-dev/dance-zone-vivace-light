@@ -14,3 +14,9 @@ index / lesson / schedule / faq / access / trial（体験の流れ）。下部�
 
 ## 編集
 `build.py` からHTMLを生成します（`python3 build.py`）。
+
+## フォント
+Google Fonts の Zen Maru Gothic（丸ゴシック）を見出し・本文・ボタン・キャプションすべてに使用。未読込時は Hiragino Maru Gothic ProN / Yu Gothic Medium / Meiryo にフォールバック。
+
+## Instagram
+公式 [@vivacedancezone](https://www.instagram.com/vivacedancezone/) へのリンクをトップ（体験入口付近）と全ページのフッターに配置。

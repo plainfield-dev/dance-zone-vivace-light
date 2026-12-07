@@ -5,6 +5,8 @@ TEL = "tel:08043920798"
 MAP = "https://www.google.com/maps/search/?api=1&query=%E5%85%B5%E5%BA%AB%E7%9C%8C%E6%98%8E%E7%9F%B3%E5%B8%82%E5%A4%A7%E4%B9%85%E4%BF%9D%E7%94%BA%E9%A7%85%E5%89%8D1%E4%B8%81%E7%9B%AE11-8"
 NAV = [("index", "ホーム"), ("lesson", "レッスン"), ("schedule", "スケジュール"),
        ("faq", "ご質問"), ("access", "アクセス"), ("trial", "体験の流れ")]
+PETALS = "".join(f'<i class="{c}" style="--x:{x}%;--d:{d}s;--s:{s}rem"></i>' for x, d, s, c in
+                 [(5, 1, 1.1, "pt"), (18, 5, .9, "lf"), (34, 8, 1.2, "pt"), (55, 2.5, 1, "lf"), (72, 6.5, 1.1, "pt"), (92, 3.5, .9, "lf")])
 NOTES = "".join(f'<span style="--x:{x}%;--d:{d}s;--s:{s}rem">{n}</span>' for x, d, s, n in
                 [(8, 0, 1.6, "♪"), (24, 3, 1.2, "♫"), (46, 6, 1.8, "♪"), (66, 1.5, 1.3, "♫"), (86, 4.5, 1.6, "♪")])
 
@@ -21,7 +23,9 @@ def page(key, title, desc, body, hero=False):
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#23262a">
 <link rel="icon" href="./assets/images/favicon.png" type="image/png">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./css/tokens.css">
 <link rel="stylesheet" href="./css/light.css">
 </head>
@@ -38,6 +42,7 @@ def page(key, title, desc, body, hero=False):
 <p class="ft-name">Dance zone VIVACE</p>
 <p>〒674-0058 兵庫県明石市大久保町駅前1丁目11-8 水田ビル3F</p>
 <p>10:00〜21:00 ／ 日曜定休 ／ <a href="{TEL}">080-4392-0798</a></p>
+<p><a class="ig" href="https://www.instagram.com/vivacedancezone/" target="_blank" rel="noopener">Instagram @vivacedancezone</a></p>
 <p class="small">※この版ではボタン音・BGMは付けていません</p>
 </div></footer>
 <div class="fix" aria-label="かんたん連絡">
@@ -58,20 +63,21 @@ pages = {}
 
 pages["index"] = page("index", "明石・大久保の社交ダンス教室", "明石・JR大久保駅徒歩2分の社交ダンス教室。40分無料体験、入会金・月会費なし。", f"""
 <section class="top">
-<div class="notes" aria-hidden="true">{NOTES}</div>
+<div class="notes" aria-hidden="true">{NOTES}{PETALS}</div>
 <div class="wrap top-in">
 <div class="top-txt">
 <img class="logo" src="./assets/images/vivace-logo-black.png" width="900" height="1122" alt="Dance zone VIVACE ロゴ">
 <h1>踊ると、<br>笑顔になる。</h1>
 <p class="chips"><span>40分 無料体験</span><span>入会金・月会費なし</span></p>
 <p><a class="btn line" href="./trial.html">体験レッスンへ</a></p>
+<p class="igrow"><a class="ig" href="https://www.instagram.com/vivacedancezone/" target="_blank" rel="noopener">Instagram @vivacedancezone</a></p>
 </div>
 <div class="arch"><img src="./assets/images/hero-hold.jpg" width="1200" height="1050" alt="手を取り合って踊る講師ペア"></div>
 </div>
 </section>
 
 <section class="sec mist"><div class="wrap">
-<h2>雰囲気</h2>
+<h2><i class="orn" aria-hidden="true"></i>雰囲気</h2>
 <div class="photos collage">
 <figure><img class="ph" src="./assets/images/real-dance-studio.jpg" width="1100" height="791" alt="明るいスタジオで踊る様子" loading="lazy"><figcaption>明るいスタジオ</figcaption></figure>
 <figure><img class="ph arch-s" src="./assets/images/real-group-smile.jpg" width="1100" height="733" alt="グループで笑うレッスン風景" loading="lazy"><figcaption>みんなで笑顔</figcaption></figure>
@@ -80,7 +86,7 @@ pages["index"] = page("index", "明石・大久保の社交ダンス教室", "�
 </div></section>
 
 <section class="sec"><div class="wrap">
-<h2>料金の目安</h2>
+<h2><i class="orn" aria-hidden="true"></i>料金の目安</h2>
 <ul class="prices">
 <li><span>入門</span><b>2,250円<small>／25分</small></b></li>
 <li><span>初心者</span><b>2,700円<small>／25分</small></b></li>
@@ -93,7 +99,7 @@ pages["index"] = page("index", "明石・大久保の社交ダンス教室", "�
 </div></section>
 
 <section class="sec mist"><div class="wrap">
-<h2>お客様の声</h2>
+<h2><i class="orn" aria-hidden="true"></i>お客様の声</h2>
 <div class="voices">
 <blockquote><p>初めてでも、すぐ楽しかった。</p><cite>サンプル文（公開前に差し替え）</cite></blockquote>
 <blockquote><p>先生が、やさしい。</p><cite>サンプル文（公開前に差し替え）</cite></blockquote>
@@ -104,7 +110,7 @@ pages["index"] = page("index", "明石・大久保の社交ダンス教室", "�
 <section class="sec"><div class="wrap two">
 <figure class="ph-wrap tilt"><img class="ph arch-s" src="./assets/images/access-entrance.jpg" width="675" height="900" alt="スタジオの入口" loading="lazy"><figcaption>ここが入口</figcaption></figure>
 <div>
-<h2>場所・アクセス</h2>
+<h2><i class="orn" aria-hidden="true"></i>場所・アクセス</h2>
 <p class="big">JR大久保駅 徒歩2分</p>
 <p>〒674-0058 兵庫県明石市大久保町駅前1丁目11-8 水田ビル3F</p>
 <p>10:00〜21:00 ／ 日曜定休</p>
@@ -113,7 +119,7 @@ pages["index"] = page("index", "明石・大久保の社交ダンス教室", "�
 </div></section>
 
 <section class="cta"><div class="wrap">
-<h2>まずは40分、無料で。</h2>
+<h2><i class="orn" aria-hidden="true"></i>まずは40分、無料で。</h2>
 <p><a class="btn line" href="./trial.html">体験レッスンの流れ</a> <a class="btn light" href="{LINE}" target="_blank" rel="noopener">LINEで予約</a></p>
 </div></section>
 """)
@@ -131,7 +137,7 @@ pages["lesson"] = page("lesson", "レッスン", "Dance zone VIVACEのレッス�
 </div></section>
 
 <section class="sec mist"><div class="wrap">
-<h2>ご新規様割</h2>
+<h2><i class="orn" aria-hidden="true"></i>ご新規様割</h2>
 <p class="sub">経験者で、初めての方</p>
 <div class="cards two-c">
 <article class="card"><h3>個人</h3><p class="pr">30%オフ</p></article>
@@ -140,7 +146,7 @@ pages["lesson"] = page("lesson", "レッスン", "Dance zone VIVACEのレッス�
 </div></section>
 
 <section class="sec"><div class="wrap">
-<h2>先生</h2>
+<h2><i class="orn" aria-hidden="true"></i>先生</h2>
 <div class="photos two-p collage2">
 <figure><img class="ph arch-s" src="./assets/images/instructor-jasmiya.jpg" width="630" height="900" alt="ジャスミヤ先生" loading="lazy"><figcaption>ジャスミヤ</figcaption></figure>
 <figure><img class="ph arch-s" src="./assets/images/instructor-mikami.jpg" width="630" height="900" alt="三上哲史先生" loading="lazy"><figcaption>三上哲史</figcaption></figure>
