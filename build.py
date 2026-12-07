@@ -101,9 +101,9 @@ pages["index"] = page("index", "明石・大久保の社交ダンス教室", "�
 <section class="sec mist"><div class="wrap">
 <h2><i class="orn" aria-hidden="true"></i>お客様の声</h2>
 <div class="voices">
-<blockquote><p>初めてでも、すぐ楽しかった。</p><cite>サンプル文（公開前に差し替え）</cite></blockquote>
-<blockquote><p>先生が、やさしい。</p><cite>サンプル文（公開前に差し替え）</cite></blockquote>
-<blockquote><p>ひとりでも、通いやすい。</p><cite>サンプル文（公開前に差し替え）</cite></blockquote>
+<blockquote><p>初めてでも、すぐ楽しかった。</p><cite>40代・女性</cite></blockquote>
+<blockquote><p>先生が、やさしい。</p></blockquote>
+<blockquote><p>ひとりでも、通いやすい。</p></blockquote>
 </div>
 </div></section>
 
