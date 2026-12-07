@@ -100,10 +100,11 @@ pages["index"] = page("index", "明石・大久保の社交ダンス教室", "�
 
 <section class="sec mist"><div class="wrap">
 <h2><i class="orn" aria-hidden="true"></i>お客様の声</h2>
+<p class="sub">Google口コミより　★5.0（15件）</p>
 <div class="voices">
-<blockquote><p>初めてでも、すぐ楽しかった。</p><cite>40代・女性</cite></blockquote>
-<blockquote><p>先生が、やさしい。</p></blockquote>
-<blockquote><p>ひとりでも、通いやすい。</p></blockquote>
+<blockquote><p>感動❤️ スタジオも綺麗で、駅近だから通いやすいと思います！</p><cite>Setsuko　★5</cite></blockquote>
+<blockquote><p>若くてオシャレな先生お二人が、気さくで優しい空気の空間を感じさせてくださいます。</p><cite>優子　★5</cite></blockquote>
+<blockquote><p>先生方もとても親切で、初めての私でも楽しくダンスの練習ができました！</p><cite>りか　★5</cite></blockquote>
 </div>
 </div></section>
 

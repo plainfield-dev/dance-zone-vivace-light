@@ -204,3 +204,5 @@ h1,h2,h3{font-weight:700}
 .ig{display:inline-block;padding:8px 18px;border-radius:999px;border:1.5px solid var(--flower-light);color:var(--flower);font-weight:700;text-decoration:none;background:#fff;overflow-wrap:anywhere}
 .ft .ig{color:#fff;background:transparent;border-color:#f4a6b8}
 .igrow{margin-top:12px}
+
+.voices cite{font-size:.875rem}
